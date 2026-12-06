@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Principles | Constructivism</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Skip to Main Content</a>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="principles.html" class="active" aria-current="page">Design Principles</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section class="page-hero principles-hero">
+            <div class="page-hero-content">
+                <p class="subtitle">
+                    Form / Function / Composition
+                </p>
+
+                <h1>Design<br>Principles</h1>
+
+                <p class="page-tagline">
+                    Understanding the Visual Language
+                </p>
+            </div>
+
+            <div class="principles-art" aria-hidden="true">
+                <div class="construction-grid"></div>
+                <div class="principles-circle"></div>
+                <div class="principles-rectangle"></div>
+                <div class="principles-triangle"></div>
+                <div class="principles-diagonal"></div>
+                <div class="principles-small-circle"></div>
+            </div>
+        </section>
+
+        <section class="principle-section">
+            <div class="section-number" aria-hidden="true">01</div>
+
+            <div class="principle-content">
+                <h2>Geometry and Structure</h2>
+
+                <p class="principle-intro">
+                    Simple forms. Complex relationships.
+                </p>
+
+                <div class="principle-demo">
+
+                    <div class="geometry-demo" aria-hidden="true">
+                        <div class="demo-circle"></div>
+                        <div class="demo-rectangle" id="demo-rectangle"></div>
+                        <div class="demo-triangle"></div>
+                    </div>
+
+                    <div class="principle-description">
+                        <p>
+                            Constructivist compositions use basic geometric
+                            forms as structural elements. Circles, rectangles,
+                            and triangles interact through overlapping,
+                            positioning, and orientation. <a class="citation" href="sources.html#source-1">[1]</a> <a class="citation" href="sources.html#source-2">[2]</a>
+                        </p>
+
+                        <p>
+                            Rotate the black rectangle and observe how its
+                            relationship with the other shapes changes.
+                        </p>
+
+                        <div class="rotation-controls">
+                            <label for="rotation-slider">
+                                Rectangle Rotation:
+                                <span id="rotation-value">-25°</span>
+                            </label>
+
+                            <input type="range" id="rotation-slider" min="-90" max="90" step="5" value="-25">
+
+                            <button type="button" id="rotation-reset">
+                                Reset Rotation
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="principle-section">
+            <div class="section-number" aria-hidden="true">02</div>
+
+            <div class="principle-content">
+                <h2>Color and Contrast</h2>
+
+                <p class="principle-intro">
+                    Limited colors. Powerful visual impact.
+                </p>
+
+                <div class="color-palette">
+                    <div class="color-swatch swatch-red">
+                        <h3>Red</h3>
+                        <p>Emphasis and energy</p>
+                    </div>
+
+                    <div class="color-swatch swatch-black">
+                        <h3>Black</h3>
+                        <p>Structure and weight</p>
+                    </div>
+
+                    <div class="color-swatch swatch-cream">
+                        <h3>Cream</h3>
+                        <p>Background and space</p>
+                    </div>
+                </div>
+
+                <div class="contrast-grid">
+
+                    <figure class="contrast-example">
+                        <div class="contrast-art strong-contrast" role="img"
+                            aria-label="A red circle and black triangle against a cream background">
+                            <div class="contrast-circle"></div>
+                            <div class="contrast-triangle"></div>
+                        </div>
+
+                        <figcaption>
+                            <h3>Strong Contrast</h3>
+                            <p>Clear visual separation and emphasis.</p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="contrast-example">
+                        <div class="contrast-art reduced-contrast" role="img"
+                            aria-label="A muted beige circle and brown triangle against a beige background">
+                            <div class="contrast-circle"></div>
+                            <div class="contrast-triangle"></div>
+                        </div>
+
+                        <figcaption>
+                            <h3>Reduced Contrast</h3>
+                            <p>Weaker separation between elements.</p>
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+                <p class="color-explanation">
+                    Red, black, and light backgrounds frequently appear
+                    in Constructivist graphic design. A restricted color
+                    palette can establish visual hierarchy, direct
+                    attention, and strengthen the relationship between
+                    form and message. <a class="citation" href="sources.html#source-10">[10]</a> The two compositions above use
+                    identical shapes but different colors to demonstrate
+                    the visual effects of contrast.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="principle-section">
+            <div class="section-number" aria-hidden="true">03</div>
+
+            <div class="principle-content">
+                <h2>Typography and Hierarchy</h2>
+
+                <p class="principle-intro">
+                    Words as visual elements.
+                </p>
+
+                <div class="contrast-grid">
+
+                    <figure class="contrast-example">
+                        <div class="typography-art uniform-type">
+                            <span>Art</span>
+                            <span>For a Changing</span>
+                            <span>Society</span>
+                        </div>
+
+                        <figcaption>
+                            <h3>Uniform Typography</h3>
+                            <p>
+                                Equal visual weight and limited hierarchy.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="contrast-example">
+                        <div class="typography-art constructivist-type">
+                            <span class="type-art">Art</span>
+                            <span class="type-message">For a Changing</span>
+                            <span class="type-society">Society</span>
+                        </div>
+
+                        <figcaption>
+                            <h3>Constructivist Typography</h3>
+                            <p>
+                                Contrasting scale, weight, and orientation
+                                create visual emphasis.
+                            </p>
+                        </figcaption>
+                    </figure>
+
+                </div>
+
+                <p class="color-explanation">
+                    Constructivist designers treated typography as an
+                    active part of the visual composition. Bold lettering,
+                    contrasting sizes, asymmetrical alignment, and diagonal
+                    arrangements helped direct attention and reinforce
+                    the message. <a class="citation" href="sources.html#source-11">[11]</a> The examples above demonstrate how
+                    typography can transform the visual impact of
+                    identical words.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="principle-section">
+            <div class="section-number" aria-hidden="true">04</div>
+
+            <div class="principle-content">
+                <h2>Asymmetry and Movement</h2>
+
+                <p class="principle-intro">
+                    Creating movement through visual imbalance.
+                </p>
+
+                <div class="principle-demo">
+
+                    <figure class="movement-example">
+                        <div class="movement-art" id="movement-art" aria-hidden="true">
+                            <div class="movement-circle"></div>
+                            <div class="movement-bar bar-left"></div>
+                            <div class="movement-bar bar-right"></div>
+                            <div class="movement-line"></div>
+                        </div>
+
+                        <figcaption id="movement-caption">
+                            Symmetrical Composition
+                        </figcaption>
+                    </figure>
+
+                    <div class="principle-description">
+                        <p>
+                            Constructivist designers frequently used
+                            diagonal lines, uneven arrangements, and
+                            contrasting visual weights to create a sense
+                            of movement within a static composition. <a class="citation" href="sources.html#source-10">[10]</a> <a class="citation" href="sources.html#source-11">[11]</a>
+                        </p>
+
+                        <p>
+                            Switch between the two arrangements and observe
+                            how the same geometric elements create
+                            different visual experiences.
+                        </p>
+
+                        <div class="rotation-controls">
+                            <button type="button" id="movement-toggle">
+                                Switch to Asymmetrical
+                            </button>
+                        </div>
+
+                        <div class="movement-observation" aria-live="polite">
+                            <h3 id="movement-heading">
+                                Stable Balance
+                            </h3>
+
+                            <p id="movement-description">
+                                Centered elements and mirrored arrangements
+                                create stability and order.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Constructivism: An Interactive Exploration of Art and Design</p>
+        <p>SI 539 Final Project | Fall 2026</p>
+        <p>
+            <a href="sources.html">Sources and Image Credits</a>
+        </p>
+    </footer>
+
+</body>
+
+</html>
