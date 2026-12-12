@@ -61,10 +61,25 @@
 
                 <div class="principle-demo">
 
-                    <div class="geometry-demo" aria-hidden="true">
-                        <div class="demo-circle"></div>
-                        <div class="demo-rectangle" id="demo-rectangle"></div>
-                        <div class="demo-triangle"></div>
+                    <div class="interactive-demo">
+                        <div class="geometry-demo" aria-hidden="true">
+                            <div class="demo-circle"></div>
+                            <div class="demo-rectangle" id="demo-rectangle"></div>
+                            <div class="demo-triangle"></div>
+                        </div>
+
+                        <div class="rotation-controls">
+                            <label for="rotation-slider">
+                                Rectangle Rotation:
+                                <span id="rotation-value">-25°</span>
+                            </label>
+
+                            <input type="range" id="rotation-slider" min="-90" max="90" step="5" value="-25">
+
+                            <button type="button" id="rotation-reset">
+                                Reset Rotation
+                            </button>
+                        </div>
                     </div>
 
                     <div class="principle-description">
@@ -79,19 +94,6 @@
                             Rotate the black rectangle and observe how its
                             relationship with the other shapes changes.
                         </p>
-
-                        <div class="rotation-controls">
-                            <label for="rotation-slider">
-                                Rectangle Rotation:
-                                <span id="rotation-value">-25°</span>
-                            </label>
-
-                            <input type="range" id="rotation-slider" min="-90" max="90" step="5" value="-25">
-
-                            <button type="button" id="rotation-reset">
-                                Reset Rotation
-                            </button>
-                        </div>
                     </div>
 
                 </div>
@@ -238,32 +240,19 @@
 
                 <div class="principle-demo">
 
-                    <figure class="movement-example">
-                        <div class="movement-art" id="movement-art" aria-hidden="true">
-                            <div class="movement-circle"></div>
-                            <div class="movement-bar bar-left"></div>
-                            <div class="movement-bar bar-right"></div>
-                            <div class="movement-line"></div>
-                        </div>
+                    <div class="interactive-demo">
+                        <figure class="movement-example">
+                            <div class="movement-art" id="movement-art" aria-hidden="true">
+                                <div class="movement-circle"></div>
+                                <div class="movement-bar bar-left"></div>
+                                <div class="movement-bar bar-right"></div>
+                                <div class="movement-line"></div>
+                            </div>
 
-                        <figcaption id="movement-caption">
-                            Symmetrical Composition
-                        </figcaption>
-                    </figure>
-
-                    <div class="principle-description">
-                        <p>
-                            Constructivist designers frequently used
-                            diagonal lines, uneven arrangements, and
-                            contrasting visual weights to create a sense
-                            of movement within a static composition. <a class="citation" href="sources.html#source-10">[10]</a> <a class="citation" href="sources.html#source-11">[11]</a>
-                        </p>
-
-                        <p>
-                            Switch between the two arrangements and observe
-                            how the same geometric elements create
-                            different visual experiences.
-                        </p>
+                            <figcaption id="movement-caption">
+                                Symmetrical Composition
+                            </figcaption>
+                        </figure>
 
                         <div class="rotation-controls">
                             <button type="button" id="movement-toggle">
@@ -281,6 +270,21 @@
                                 create stability and order.
                             </p>
                         </div>
+                    </div>
+
+                    <div class="principle-description">
+                        <p>
+                            Constructivist designers frequently used
+                            diagonal lines, uneven arrangements, and
+                            contrasting visual weights to create a sense
+                            of movement within a static composition. <a class="citation" href="sources.html#source-10">[10]</a> <a class="citation" href="sources.html#source-11">[11]</a>
+                        </p>
+
+                        <p>
+                            Switch between the two arrangements and observe
+                            how the same geometric elements create
+                            different visual experiences.
+                        </p>
                     </div>
 
                 </div>

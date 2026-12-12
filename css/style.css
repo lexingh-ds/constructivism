@@ -1158,6 +1158,13 @@ footer {
     align-items: center;
 }
 
+.interactive-demo {
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto;
+    min-width: 0;
+}
+
 .principle-description p {
     line-height: 1.8;
     margin-bottom: 20px;
@@ -1212,8 +1219,7 @@ footer {
     display: flex;
     flex-direction: column;
     gap: 20px;
-    border-top: 3px solid var(--black);
-    padding-top: 20px;
+    margin-top: 15px;
 }
 
 .rotation-controls label {
@@ -1225,6 +1231,7 @@ footer {
     width: 100%;
     accent-color: var(--red);
     cursor: pointer;
+    margin: 0;
 }
 
 .rotation-controls button {
@@ -1711,21 +1718,399 @@ footer {
     display: none;
 }
 
+.sources-hero {
+    padding: 80px 5%;
+    border-bottom: 5px solid var(--black);
+}
+
+.sources-hero h1 {
+    font-size: clamp(3rem, 8vw, 8rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.sources-section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+    padding: 60px 5%;
+    border-bottom: 2px solid var(--black);
+}
+
+.sources-content {
+    min-width: 0;
+}
+
+.sources-content h2 {
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.sources-content p {
+    line-height: 1.8;
+}
+
+.sources-content ol {
+    list-style: decimal;
+    padding-left: 25px;
+    margin-top: 25px;
+}
+
+.sources-content li {
+    padding: 15px 0;
+    line-height: 1.8;
+    border-bottom: 1px solid var(--red);
+    overflow-wrap: anywhere;
+}
+
+.sources-content a {
+    color: #651D17;
+    text-decoration: underline;
+}
+
+footer a {
+    color: inherit;
+    text-decoration: underline;
+}
+
+.sources-hero .subtitle {
+    color: #651D17;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+}
+
+.citation {
+    color: #651D17;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.sources-content li:target {
+    background-color: #D8CBB2;
+}
+
+.featured-artwork .citation {
+    color: #FFFFFF;
+}
+
 @media screen and (max-width: 767px) {
-    .principles-art,
-    .gallery-art {
-        height: 280px;
-        max-width: 300px;
+    nav ul {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        padding: 12px 5%;
     }
 
-    .typography-art {
-        min-height: 250px;
+    nav a {
+        text-align: center;
+        font-size: 0.9rem;
+        padding: 12px 8px;
+        min-height: 44px;
+    }
+
+    h2 {
+        font-size: 1.75rem;
+    }
+
+    .hero,
+    .page-hero,
+    .sources-hero,
+    .introduction,
+    .explore,
+    .timeline-section,
+    .artists-section,
+    .applications-section,
+    .principle-section,
+    .gallery-section,
+    .sources-section {
+        padding: 35px 5%;
+        gap: 20px;
+    }
+
+    .section-number {
+        font-size: 3.5rem;
+        padding-bottom: 10px;
+    }
+
+    .hero h1 {
+        font-size: clamp(1.5rem, 8vw, 3.5rem);
+        margin: 20px 0;
+    }
+
+    .hero h1 span {
+        display: inline;
+        font-size: inherit;
+    }
+
+    .hero-slogan {
+        margin: 10px 0 15px;
+    }
+
+    .hero-art {
+        max-width: 420px;
+        margin: 20px auto 0;
+    }
+
+    .page-hero-content {
+        padding-left: 15px;
+        border-left-width: 5px;
+    }
+
+    .page-hero h1,
+    .sources-hero h1 {
+        font-size: clamp(2rem, 7.5vw, 3.5rem);
+        overflow-wrap: break-word;
+    }
+
+    .page-tagline {
+        font-size: 1.15rem;
+    }
+
+    .explore-card,
+    .artist-collaboration,
+    .history-legacy,
+    .application-card {
         padding: 20px;
     }
 
-    .artwork-image {
-        height: 280px;
+    .card-number {
+        font-size: 3rem;
+        margin-bottom: 12px;
+    }
+
+    .explore-card p {
+        margin: 10px 0 15px;
+    }
+
+    .explore-card a {
+        padding: 10px 0;
+    }
+
+    .timeline {
+        padding-left: 18px;
+    }
+
+    .timeline-event::before {
+        left: -28px;
+    }
+
+    .timeline-event {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .timeline-date {
+        font-size: 1.3rem;
+    }
+
+    .timeline-event summary,
+    .timeline-event details p {
         padding: 15px;
+    }
+
+    .artist-profile {
+        padding: 25px 0;
+        gap: 20px;
+    }
+
+    .artist-portrait {
+        max-width: 200px;
+    }
+
+    .application-art {
+        height: 150px;
+    }
+
+    .principles-art,
+    .gallery-art {
+        height: auto;
+        aspect-ratio: 1 / 1;
+        max-width: 300px;
+    }
+
+    .principle-demo {
+        gap: 20px;
+    }
+
+    .rotation-controls {
+        gap: 12px;
+    }
+
+    .rotation-controls input,
+    .rotation-controls button,
+    .animation-button,
+    .filter-button {
+        min-height: 44px;
+    }
+
+    .color-palette {
+        gap: 8px;
+    }
+
+    .color-swatch {
+        min-height: 90px;
+        padding: 12px;
+    }
+
+    .color-swatch h3 {
+        font-size: 1.15rem;
+    }
+
+    .interactive-demo {
+        max-width: 320px;
+    }
+
+    .rotation-controls input {
+        appearance: none;
+        background: transparent;
+    }
+
+    .rotation-controls input::-webkit-slider-runnable-track {
+        height: 6px;
+        background: var(--black);
+    }
+
+    .rotation-controls input::-webkit-slider-thumb {
+        appearance: none;
+        width: 24px;
+        height: 24px;
+        margin-top: -9px;
+        border-radius: 50%;
+        background: var(--red);
+    }
+
+    .rotation-controls input::-moz-range-track {
+        height: 6px;
+        background: var(--black);
+    }
+
+    .rotation-controls input::-moz-range-thumb {
+        width: 24px;
+        height: 24px;
+        border: 0;
+        border-radius: 50%;
+        background: var(--red);
+    }
+
+    .movement-example figcaption {
+        padding: 10px 0;
+    }
+
+    .movement-observation {
+        margin-top: 15px;
+    }
+
+    .contrast-grid {
+        gap: 12px;
+    }
+
+    .contrast-example h3 {
+        font-size: 1rem;
+        overflow-wrap: anywhere;
+    }
+
+    .typography-art {
+        padding: 8px;
+        min-height: 145px;
+    }
+
+    .uniform-type {
+        gap: 6px;
+        font-size: clamp(0.75rem, 3vw, 1rem);
+    }
+
+    .type-art {
+        font-size: clamp(1.5rem, 6vw, 3rem);
+        border-left-width: 4px;
+        padding-left: 5px;
+    }
+
+    .type-message {
+        font-size: 0.65rem;
+        letter-spacing: 0;
+        margin: 5px 0 10px;
+    }
+
+    .type-society {
+        width: 100%;
+        font-size: clamp(0.75rem, 3.5vw, 1.5rem);
+        padding: 5px 0;
+    }
+
+    .gallery-filters {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 25px;
+    }
+
+    .filter-button {
+        padding: 10px 6px;
+        overflow-wrap: break-word;
+    }
+
+    .artwork-grid {
+        gap: 20px;
+    }
+
+    .artwork-image {
+        height: auto;
+        aspect-ratio: 4 / 3;
+        padding: 12px;
+    }
+
+    .artwork-info {
+        padding: 18px;
+    }
+
+    .artwork-info h3 {
+        font-size: 1.25rem;
+    }
+
+    .sources-content ol {
+        padding-left: 20px;
+        margin-top: 15px;
+    }
+
+    .sources-content li {
+        padding: 12px 0;
+        line-height: 1.6;
+    }
+}
+
+@media screen and (min-width: 375px) {
+    .contrast-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 600px) {
+    .explore-grid,
+    .applications-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .gallery-card {
+        grid-column: 1 / -1;
+    }
+
+    .color-palette {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media screen and (min-width: 700px) {
+    .artwork-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .featured-artwork {
+        grid-column: 1 / -1;
     }
 }
 
@@ -1736,7 +2121,8 @@ footer {
     .artists-section,
     .applications-section,
     .principle-section,
-    .gallery-section {
+    .gallery-section,
+    .sources-section {
         grid-template-columns: 120px minmax(0, 1fr);
         gap: 40px;
     }
@@ -1757,13 +2143,6 @@ footer {
         grid-template-columns: 1fr 2fr;
     }
 
-    .color-palette {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .contrast-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
 }
 
 @media screen and (min-width: 900px) {
@@ -1791,13 +2170,13 @@ footer {
         grid-template-columns: 1fr 1.2fr 1fr;
     }
 
+    .gallery-card {
+        grid-column: auto;
+    }
+
     .timeline-event {
         grid-template-columns: 160px minmax(0, 1fr);
         align-items: start;
-    }
-
-    .applications-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
     .principle-demo {
@@ -1805,12 +2184,7 @@ footer {
         gap: 40px;
     }
 
-    .artwork-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
     .featured-artwork {
-        grid-column: 1 / -1;
         display: grid;
         grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
         align-items: stretch;
@@ -1898,89 +2272,3 @@ footer {
     }
 }
 
-.sources-hero {
-    padding: 80px 5%;
-    border-bottom: 5px solid var(--black);
-}
-
-.sources-hero h1 {
-    font-size: clamp(3rem, 8vw, 8rem);
-    font-weight: 900;
-    text-transform: uppercase;
-    line-height: 1;
-    margin: 25px 0;
-}
-
-.sources-section {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 25px;
-    padding: 60px 5%;
-    border-bottom: 2px solid var(--black);
-}
-
-.sources-content {
-    min-width: 0;
-}
-
-.sources-content h2 {
-    font-weight: 900;
-    text-transform: uppercase;
-    margin-bottom: 20px;
-}
-
-.sources-content p {
-    line-height: 1.8;
-}
-
-.sources-content ol {
-    list-style: decimal;
-    padding-left: 25px;
-    margin-top: 25px;
-}
-
-.sources-content li {
-    padding: 15px 0;
-    line-height: 1.8;
-    border-bottom: 1px solid var(--red);
-    overflow-wrap: anywhere;
-}
-
-.sources-content a {
-    color: #651D17;
-    text-decoration: underline;
-}
-
-footer a {
-    color: inherit;
-    text-decoration: underline;
-}
-
-@media screen and (min-width: 768px) {
-    .sources-section {
-        grid-template-columns: 120px minmax(0, 1fr);
-        gap: 40px;
-    }
-}
-
-.sources-hero .subtitle {
-    color: #651D17;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 2px;
-    font-size: 0.85rem;
-}
-
-.citation {
-    color: #651D17;
-    font-weight: bold;
-    text-decoration: underline;
-}
-
-.sources-content li:target {
-    background-color: #D8CBB2;
-}
-
-.featured-artwork .citation {
-    color: #FFFFFF;
-}
